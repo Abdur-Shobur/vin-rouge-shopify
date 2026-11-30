@@ -8,7 +8,16 @@
   endif
   assign tone_a = section.settings.tone_a | default: '#c9843f'
   assign tone_b = section.settings.tone_b | default: '#6b1e2c'
+  assign chip_width = section.settings.chip_width | default: 370
+  assign chip_width_mobile = section.settings.chip_width_mobile | default: 100
 -%}
+
+<style>
+  #vr-hero-{{ section.id }} {
+    --vr-chip-width: {{ chip_width }}px;
+    --vr-chip-width-mobile: {{ chip_width_mobile }}%;
+  }
+</style>
 
 <section class="vr-hero" id="vr-hero-{{ section.id }}">
   <div class="vr-container vr-hero__grid">
@@ -36,6 +45,9 @@
             assign chip_image = featured.images[1]
           endif
           assign display_title = featured.metafields.custom.display_title | default: featured.title
+          if featured.metafields.custom.display_title == blank
+            assign display_title = featured.title | truncate: 28
+          endif
           assign min_price = featured.price_min | money
         -%}
         <a class="vr-hero-tag" href="{{ featured.url }}">
@@ -98,9 +110,35 @@
       "label": "Hero image"
     },
     {
+      "type": "header",
+      "content": "Featured product chip"
+    },
+    {
       "type": "product",
       "id": "featured_product",
-      "label": "Featured product chip"
+      "label": "Featured product"
+    },
+    {
+      "type": "range",
+      "id": "chip_width",
+      "min": 260,
+      "max": 520,
+      "step": 10,
+      "unit": "px",
+      "label": "Chip width (desktop)",
+      "default": 370,
+      "info": "Controls the featured product chip width on tablet and desktop."
+    },
+    {
+      "type": "range",
+      "id": "chip_width_mobile",
+      "min": 70,
+      "max": 100,
+      "step": 2,
+      "unit": "%",
+      "label": "Chip width (mobile)",
+      "default": 100,
+      "info": "Percent of the hero image width on small screens."
     },
     {
       "type": "text",

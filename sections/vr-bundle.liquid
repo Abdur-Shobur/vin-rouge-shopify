@@ -28,6 +28,9 @@
     {%- if product != blank -%}
       {%- liquid
         assign display_title = product.metafields.custom.display_title | default: product.title
+        if product.metafields.custom.display_title == blank
+          assign display_title = product.title | truncate: 48
+        endif
         assign compare = product.compare_at_price
         if product.selected_or_first_available_variant.compare_at_price
           assign compare = product.selected_or_first_available_variant.compare_at_price

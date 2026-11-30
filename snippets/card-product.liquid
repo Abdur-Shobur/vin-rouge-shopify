@@ -203,10 +203,16 @@
     {%- endcapture -%}
 
     {% comment %} Render | Product Add-To-Cart Button {% endcomment %}
+    {%- liquid
+      assign vr_atc_title = settings.product_card_add_to_cart_icon_hover_text | default: 'Add to bag'
+      assign vr_atc_label = vr_atc_title | append: ' — ' | append: product_ref.title
+    -%}
     {%- if product_ref.variants.size == 1 and settings.product_card_enable_single_add_to_cart_button -%}
       <button
         type="submit"
         class="{{ button_classes }}"
+        title="{{ vr_atc_title | escape }}"
+        aria-label="{{ vr_atc_label | escape }}"
         {%- unless product_ref.available -%}disabled{%- endunless -%}
       >
         {{- button_content -}}
@@ -219,6 +225,8 @@
         tabindex="{% if is_in_drawer == true %}-1{% else %}0{% endif %}"
         aria-expanded="false"
         aria-controls="quick-cart-drawer"
+        title="{{ vr_atc_title | escape }}"
+        aria-label="{{ vr_atc_label | escape }}"
         data-product-url="{{- product_ref.handle | prepend: '/products/'  -}}"
         {%- unless product_ref.available -%}disabled{%- endunless -%}
       >

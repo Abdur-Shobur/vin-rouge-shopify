@@ -1,22 +1,34 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "vr_hero": {
       "type": "vr-hero",
       "settings": {
-        "kicker": "Hand-painted by Lauryn · Delivered instantly",
-        "heading": "Original art and <em>beautiful things</em> for the table.",
-        "lede": "Prints of Lauryn's acrylic paintings, ready to download and frame today — plus the wine tools and wooden serveware for evenings worth lingering in.",
-        "button_label_1": "Shop art prints",
-        "button_link_1": "shopify://collections/art-prints",
-        "button_label_2": "Shop hosting & wine",
-        "button_link_2": "shopify://collections/hosting",
-        "note": "Your download link arrives by email right after checkout.",
+        "image": "shopify://shop_images/Vin_Rouge_-_Founder_Image.png",
+        "featured_product": "acacia-wood-salad-bowl-set-7-piece",
+        "chip_width": 370,
+        "chip_width_mobile": 100,
         "chip_kicker": "Featured original",
         "chip_meta": "Acrylic · painted by Lauryn",
         "chip_price_label": "Prints from",
         "tone_a": "#c9843f",
-        "tone_b": "#6B1E2C",
-        "featured_product": "autumn-walk"
+        "tone_b": "#6b1e2c",
+        "kicker": "Hand-painted by Lauryn · Delivered instantly",
+        "heading": "Original art and <em>beautiful things</em> for the table.",
+        "lede": "Prints of Lauryn's acrylic paintings, ready to download and frame today — plus the wine tools and wooden serveware for evenings worth lingering in.",
+        "button_label_1": "Shop art prints",
+        "button_link_1": "shopify://collections/digital-downloads",
+        "button_label_2": "Shop hosting & wine",
+        "button_link_2": "shopify://collections/serene-sanctuary",
+        "note": "Your download link arrives by email right after checkout."
       }
     },
     "vr_trust": {
@@ -47,7 +59,11 @@
           }
         }
       },
-      "block_order": ["t1", "t2", "t3"],
+      "block_order": [
+        "t1",
+        "t2",
+        "t3"
+      ],
       "settings": {
         "accessibility_label": "Why shop with us"
       }
@@ -58,9 +74,10 @@
         "c1": {
           "type": "tile",
           "settings": {
+            "collection": "digital-downloads",
+            "link": "",
             "title": "Art prints",
             "subtitle": "5 original paintings · from $20",
-            "collection": "art-prints",
             "tone_a": "#e0b052",
             "tone_b": "#5d5a2c"
           }
@@ -68,9 +85,10 @@
         "c2": {
           "type": "tile",
           "settings": {
+            "collection": "graceful-gatherings",
+            "link": "",
             "title": "Hosting & wine",
             "subtitle": "Boards, serveware, wine tools",
-            "collection": "hosting",
             "tone_a": "#5a3a26",
             "tone_b": "#a9784a"
           }
@@ -78,9 +96,10 @@
         "c3": {
           "type": "tile",
           "settings": {
+            "collection": "serene-sanctuary",
+            "link": "",
             "title": "Guides",
             "subtitle": "Printable guides for hosts",
-            "collection": "guides",
             "tone_a": "#6b1e2c",
             "tone_b": "#d8b48a"
           }
@@ -88,15 +107,21 @@
         "c4": {
           "type": "tile",
           "settings": {
+            "collection": "graceful-gatherings",
+            "link": "",
             "title": "Gifts under $50",
             "subtitle": "Hostess & housewarming",
-            "collection": "gifts",
             "tone_a": "#c08a55",
             "tone_b": "#6b1e2c"
           }
         }
       },
-      "block_order": ["c1", "c2", "c3", "c4"],
+      "block_order": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
       "settings": {
         "heading": "Shop by what you're looking for"
       }
@@ -108,8 +133,9 @@
         "heading": "Painted by hand. Yours in minutes.",
         "text": "Each print starts as an acrylic painting in Lauryn's studio. Download the 300 DPI file and print it at home or at any print shop.",
         "link_label": "View all prints",
-        "link": "shopify://collections/art-prints",
-        "collection": "art-prints",
+        "link": "",
+        "collection": "digital-downloads",
+        "product_list": [],
         "products_to_show": 5,
         "columns": 5,
         "tighten_top": true
@@ -140,15 +166,20 @@
           }
         }
       },
-      "block_order": ["s1", "s2", "s3"],
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ],
       "settings": {
+        "image": "shopify://shop_images/Vin_Rouge_-_Founder_Image.png",
+        "tone_a": "#d8c3b0",
+        "tone_b": "#8a5a4a",
         "kicker": "Meet the artist",
         "quote": "Every print in the collection starts with a brush, a canvas and a quiet afternoon.",
         "cite": "Lauryn, founder of Vin Rouge and the artist behind every original piece",
         "button_label": "Read our story",
-        "button_link": "shopify://pages/about-us",
-        "tone_a": "#d8c3b0",
-        "tone_b": "#8a5a4a"
+        "button_link": "shopify://pages/about-us"
       }
     },
     "vr_hosting": {
@@ -159,7 +190,8 @@
         "text": "Walnut boards, acacia serveware and wine tools chosen for tables that fill up slowly.",
         "link_label": "Shop hosting & wine",
         "link": "shopify://collections/hosting",
-        "collection": "hosting",
+        "collection": "graceful-gatherings",
+        "product_list": [],
         "products_to_show": 4,
         "columns": 4,
         "tighten_top": false
@@ -168,18 +200,50 @@
     "vr_bundle": {
       "type": "vr-bundle",
       "blocks": {
-        "b1": { "type": "bullet", "settings": { "text": "Wine nights" } },
-        "b2": { "type": "bullet", "settings": { "text": "Room styling" } },
-        "b3": { "type": "bullet", "settings": { "text": "Dinner parties" } },
-        "b4": { "type": "bullet", "settings": { "text": "Wine tasting" } },
-        "b5": { "type": "bullet", "settings": { "text": "30-day home reset" } }
+        "b1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Wine nights"
+          }
+        },
+        "b2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Room styling"
+          }
+        },
+        "b3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Dinner parties"
+          }
+        },
+        "b4": {
+          "type": "bullet",
+          "settings": {
+            "text": "Wine tasting"
+          }
+        },
+        "b5": {
+          "type": "bullet",
+          "settings": {
+            "text": "30-day home reset"
+          }
+        }
       },
-      "block_order": ["b1", "b2", "b3", "b4", "b5"],
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
       "settings": {
+        "background_image": "shopify://shop_images/Vin_Rough_16_76b653eb-7f3a-4b19-aa40-f11e5784ea9a.png",
         "kicker": "Digital guides",
         "heading": "All five guides, one download.",
         "text": "Plan wine nights, style a room, host a dinner party, run a tasting and reset your home in 30 days — printable, and on your device in minutes.",
-        "product": "the-complete-vin-rouge-collection",
+        "product": "vin-rouge-wine-glass-caddy-acacia-home-decor",
         "button_label": "Add to cart"
       }
     },
