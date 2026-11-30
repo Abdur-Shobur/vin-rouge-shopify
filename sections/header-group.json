@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "localization_FXcM4j": {
+          "type": "localization",
+          "disabled": true,
+          "settings": {
+            "show_on": "both"
+          }
+        },
+        "link_pEAxig": {
+          "type": "link",
+          "disabled": true,
+          "settings": {
+            "show_on": "desktop",
+            "link_label": "Our Stores",
+            "link": "",
+            "icon": "theme-box"
+          }
+        },
+        "5e0cad2e-d931-416e-ac29-51a4a683ade2": {
+          "type": "text-slide",
+          "settings": {
+            "content": "<p>Free US shipping on orders over $50</p>",
+            "icon": "theme-release"
+          }
+        },
+        "cee0c4f6-5546-43a3-bfc3-2f3afa36d9d5": {
+          "type": "text-slide",
+          "settings": {
+            "content": "<p>Art prints download instantly — no waiting</p>",
+            "icon": "theme-world"
+          }
+        },
+        "text_slide_tYADx9": {
+          "type": "text-slide",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Intentionally Curated. Beautifully Lived.</p>",
+            "icon": "theme-world"
+          }
+        },
+        "text_slide_M7Rj9b": {
+          "type": "text-slide",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Original Art & Wine Accessories for the Home</p>",
+            "icon": "theme-world"
+          }
+        },
+        "text_slide_EJKxYW": {
+          "type": "text-slide",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Discover the Vin Rouge Edit</p>",
+            "icon": "theme-world"
+          }
+        },
+        "link_h8t4xz": {
+          "type": "link",
+          "disabled": true,
+          "settings": {
+            "show_on": "desktop",
+            "link_label": "New Products",
+            "link": "",
+            "icon": "theme-box"
+          }
+        },
+        "timer_UXXqcR": {
+          "type": "timer",
+          "disabled": true,
+          "settings": {
+            "show_on": "desktop",
+            "timer_year": 2024,
+            "timer_month": "08",
+            "timer_day": 1,
+            "timer_hour": 0,
+            "timer_minute": 0,
+            "timer_end_message": "Sale has ended",
+            "show_timer_days": true,
+            "show_timer_hours": true,
+            "show_timer_minutes": true,
+            "show_timer_seconds": true
+          }
+        }
+      },
+      "block_order": [
+        "localization_FXcM4j",
+        "link_pEAxig",
+        "5e0cad2e-d931-416e-ac29-51a4a683ade2",
+        "cee0c4f6-5546-43a3-bfc3-2f3afa36d9d5",
+        "text_slide_tYADx9",
+        "text_slide_M7Rj9b",
+        "text_slide_EJKxYW",
+        "link_h8t4xz",
+        "timer_UXXqcR"
+      ],
+      "custom_css": [],
+      "settings": {
+        "text_block_behaviour": "slider",
+        "slider_autoplay_interval": 4,
+        "font_weight": "500",
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "image_link_text_LFVi6M": {
+          "type": "image-link-text",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-6",
+            "card_aspect_ratio": "same_as_section",
+            "content_position_horizontal": "align-start text-start",
+            "content_position_vertical": "justify-end",
+            "title": "",
+            "subtitle": "",
+            "link": ""
+          }
+        },
+        "image_link_text_zLjiRb": {
+          "type": "image-link-text",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-6",
+            "card_aspect_ratio": "same_as_section",
+            "content_position_horizontal": "align-start text-start",
+            "content_position_vertical": "justify-end",
+            "title": "",
+            "subtitle": "",
+            "link": ""
+          }
+        },
+        "image_link_text_L46XXP": {
+          "type": "image-link-text",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-6",
+            "card_aspect_ratio": "same_as_section",
+            "content_position_horizontal": "align-start text-start",
+            "content_position_vertical": "justify-end",
+            "title": "",
+            "subtitle": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_link_text_LFVi6M",
+        "image_link_text_zLjiRb",
+        "image_link_text_L46XXP"
+      ],
+      "custom_css": [],
+      "settings": {
+        "layout": "",
+        "sticky": true,
+        "nav_items_border": false,
+        "drawer_layer": true,
+        "logo": "shopify://shop_images/Untitled_design_14_1.png",
+        "logo_transparent": "shopify://shop_images/Version_1_without_bg_1.png",
+        "logo_svg_code": "",
+        "logo_width": 166,
+        "logo_width_mobile": 126,
+        "logo_font_size": 4,
+        "transparent_header_bottom_border": true,
+        "country_drawer_header": true,
+        "country_drawer_navigation_menu": true,
+        "utils_link_display": "icon",
+        "first_additional_link_title": "",
+        "first_additional_link_url": "",
+        "second_additional_link_title": "",
+        "second_additional_link_url": "",
+        "menu": "main-menu",
+        "menu_mobile": "",
+        "submenu": "",
+        "menu_mobile_card_column_count": "2",
+        "link_size": "xs",
+        "parent_link_size": "xxl",
+        "parent_without_submenu_size": "h5",
+        "submenu_text_transform": "uppercase",
+        "spacing_between_cards": "3",
+        "card_aspect_ratio": "auto",
+        "card_aspect_ratio_mobile": "auto",
+        "megamenu_dropdown_column_width": 23.4,
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-4",
+        "color_scheme_for_dropdown": "scheme-2",
+        "color_scheme_for_drawer": ""
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

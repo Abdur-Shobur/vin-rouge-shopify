@@ -1,0 +1,137 @@
+{%- assign product = section.settings.product -%}
+
+<section class="vr-band" aria-labelledby="vr-bundle-{{ section.id }}">
+  <div class="vr-band__bg">
+    {%- if section.settings.background_image != blank -%}
+      {{
+        section.settings.background_image
+        | image_url: width: 2000
+        | image_tag: loading: 'lazy', alt: ''
+      }}
+    {%- else -%}
+      <div style="width:100%;height:100%;background:linear-gradient(150deg,#4a1420,#a9784a);"></div>
+    {%- endif -%}
+  </div>
+  <div class="vr-container vr-band__inner">
+    <div class="vr-band-copy vr-reveal">
+      {%- if section.settings.kicker != blank -%}
+        <span class="vr-kicker" style="color:#f0cfc6">{{ section.settings.kicker }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 id="vr-bundle-{{ section.id }}">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <p>{{ section.settings.text }}</p>
+      {%- endif -%}
+    </div>
+
+    {%- if product != blank -%}
+      {%- liquid
+        assign display_title = product.metafields.custom.display_title | default: product.title
+        assign compare = product.compare_at_price
+        if product.selected_or_first_available_variant.compare_at_price
+          assign compare = product.selected_or_first_available_variant.compare_at_price
+        endif
+      -%}
+      <div class="vr-bundle-card vr-reveal">
+        <div class="vr-media" style="--a:#6b1e2c;--b:#d8b48a">
+          {%- if product.featured_image != blank -%}
+            {{ product.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', alt: display_title }}
+          {%- endif -%}
+        </div>
+        <div>
+          <h3>{{ display_title }}</h3>
+          {%- if section.blocks.size > 0 -%}
+            <ul>
+              {%- for block in section.blocks -%}
+                <li {{ block.shopify_attributes }}>{{ block.settings.text }}</li>
+              {%- endfor -%}
+            </ul>
+          {%- endif -%}
+          <p class="price">
+            {{ product.price | money }}
+            {%- if compare > product.price -%}
+              <s>{{ compare | money }}</s>
+            {%- endif -%}
+          </p>
+          {%- form 'product', product, class: 'vr-bundle-form' -%}
+            <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+            <button type="submit" class="vr-btn vr-btn-primary vr-btn-block" style="margin-top:.9rem" name="add">
+              {{ section.settings.button_label | default: 'Add to cart' }}
+            </button>
+          {%- endform -%}
+        </div>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "VR Bundle band",
+  "tag": "section",
+  "class": "section-vr-bundle",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Digital guides"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "All five guides, one download."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Plan wine nights, style a room, host a dinner party, run a tasting and reset your home in 30 days — printable, and on your device in minutes."
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Bundle product"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Add to cart"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "bullet",
+      "name": "Bullet",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Wine nights"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "VR Bundle band",
+      "blocks": [
+        { "type": "bullet", "settings": { "text": "Wine nights" } },
+        { "type": "bullet", "settings": { "text": "Room styling" } },
+        { "type": "bullet", "settings": { "text": "Dinner parties" } },
+        { "type": "bullet", "settings": { "text": "Wine tasting" } },
+        { "type": "bullet", "settings": { "text": "30-day home reset" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

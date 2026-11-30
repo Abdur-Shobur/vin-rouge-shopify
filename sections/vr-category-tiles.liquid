@@ -1,0 +1,115 @@
+<section class="vr-section" aria-labelledby="vr-cats-{{ section.id }}">
+  <div class="vr-container">
+    {%- if section.settings.heading != blank -%}
+      <div class="vr-section-head vr-reveal">
+        <h2 id="vr-cats-{{ section.id }}">{{ section.settings.heading }}</h2>
+      </div>
+    {%- endif -%}
+    <div class="vr-cats">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign link = block.settings.link
+          if link == blank and block.settings.collection != blank
+            assign link = block.settings.collection.url
+          endif
+          assign tone_a = block.settings.tone_a | default: '#c08a55'
+          assign tone_b = block.settings.tone_b | default: '#6b1e2c'
+          assign img = block.settings.image
+          if img == blank and block.settings.collection != blank
+            assign img = block.settings.collection.featured_image
+          endif
+        -%}
+        <a class="vr-cat vr-reveal" href="{{ link }}" {{ block.shopify_attributes }}>
+          <div class="vr-media" style="--a:{{ tone_a }};--b:{{ tone_b }}">
+            {%- if img != blank -%}
+              {{ img | image_url: width: 900 | image_tag: loading: 'lazy', alt: block.settings.title }}
+            {%- endif -%}
+          </div>
+          <div class="vr-cat-label">
+            <div>
+              <h3>{{ block.settings.title }}</h3>
+              {%- if block.settings.subtitle != blank -%}
+                <small>{{ block.settings.subtitle }}</small>
+              {%- endif -%}
+            </div>
+            <span class="arrow">{% render 'vr-icon', name: 'arrow' %}</span>
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "VR Category tiles",
+  "tag": "section",
+  "class": "section-vr-category-tiles",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Shop by what you're looking for"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tile",
+      "name": "Category tile",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link (overrides collection)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Art prints"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Original paintings · from $20"
+        },
+        {
+          "type": "color",
+          "id": "tone_a",
+          "label": "Tone A",
+          "default": "#e0b052"
+        },
+        {
+          "type": "color",
+          "id": "tone_b",
+          "label": "Tone B",
+          "default": "#5d5a2c"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "VR Category tiles",
+      "blocks": [
+        { "type": "tile", "settings": { "title": "Art prints", "subtitle": "5 original paintings · from $20", "tone_a": "#e0b052", "tone_b": "#5d5a2c" } },
+        { "type": "tile", "settings": { "title": "Hosting & wine", "subtitle": "Boards, serveware, wine tools", "tone_a": "#5a3a26", "tone_b": "#a9784a" } },
+        { "type": "tile", "settings": { "title": "Guides", "subtitle": "Printable guides for hosts", "tone_a": "#6b1e2c", "tone_b": "#d8b48a" } },
+        { "type": "tile", "settings": { "title": "Gifts under $50", "subtitle": "Hostess & housewarming", "tone_a": "#c08a55", "tone_b": "#6b1e2c" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

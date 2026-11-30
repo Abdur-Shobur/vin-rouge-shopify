@@ -1,0 +1,358 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1658995208ad05f95f": {
+      "type": "hero-banner",
+      "blocks": {
+        "e3867974-072c-4cfe-968e-a10d22e8941a": {
+          "type": "slide",
+          "settings": {
+            "banner_layout": "hero-banner--full",
+            "color_scheme": "scheme-2",
+            "header_menu_text_color": "#ffffff",
+            "heading": "<p>The Art of Beautiful Living Starts Here</p>",
+            "subheading": "Wine accessories, original art, and home essentials — curated with intention for the way you live.",
+            "subheading_link": "",
+            "text": "",
+            "button_link_1": "/collections/all",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop the Edit",
+            "button_style_1": "button--filled",
+            "button_link_2": "/",
+            "button_label_2": "",
+            "button_style_2": "button--outlined",
+            "content_position": "end",
+            "content_alignment": "center",
+            "image": "shopify://shop_images/Vin_Rouge_-_Autumn_table.jpg",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "enable_media_overlay_desktop": true,
+            "content_position_mobile": "center",
+            "content_alignment_mobile": "center",
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_Autumn_table.jpg",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "enable_media_overlay_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "e3867974-072c-4cfe-968e-a10d22e8941a"
+      ],
+      "settings": {
+        "enable_transparent_header": true,
+        "slider_height_auto": false,
+        "slider_height": 80,
+        "slideshow_autoplay_interval": 3,
+        "show_slideshow_navigation": true,
+        "slideshow_navigation_position": "hero__swiper-buttons--sides",
+        "color_scheme_arrows": "scheme-2",
+        "show_slideshow_pagination": true,
+        "slideshow_pagination_style": "style-1",
+        "floating_bar": false
+      }
+    },
+    "9585dbdf-5519-43bd-a4c5-6aa99afe9a31": {
+      "type": "seo-content",
+      "settings": {
+        "section_layout": "boxed",
+        "heading": "",
+        "heading_size": "h3",
+        "text": "<p>At Vin Rouge, we believe the details of everyday life deserve intention. A bottle opened slowly. A wall that makes you pause. A piece chosen not because it was on trend, but because it felt right.</p><p>We are a curated lifestyle brand for those who find beauty in the ordinary — and choose to surround themselves with things that feel as good as they look.</p>",
+        "content_alignment": "center",
+        "section_width": "max-w-page",
+        "color_scheme": "",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "659a65bf-3115-47f3-af72-a53dd56039e2": {
+      "type": "dual-tiles",
+      "blocks": {
+        "template--16809880650043__659a65bf-3115-47f3-af72-a53dd56039e2-1667604434dda13274-0": {
+          "type": "tile",
+          "disabled": true,
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-5",
+            "custom_background_color": "",
+            "heading": "Heading for Dual Content Tiles",
+            "heading_size": "h3",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "button--outlined",
+            "product": "",
+            "product_width": 24,
+            "show_other_elements_with_product": true,
+            "aspect_ratio": "auto",
+            "vertical_position": "stretch",
+            "content_position": "justify-center",
+            "content_alignment": "text-center align-center",
+            "product_position": "between",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "aspect_ratio_mobile": "auto",
+            "content_alignment_mobile": "text-center--mobile align-center--mobile",
+            "content_position_mobile": "justify-center--mobile",
+            "product_position_mobile": "between",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "3"
+          }
+        },
+        "template--16809880650043__659a65bf-3115-47f3-af72-a53dd56039e2-1667604434dda13274-1": {
+          "type": "tile",
+          "disabled": true,
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-4",
+            "custom_background_color": "",
+            "heading": "Heading for Dual Content Tiles",
+            "heading_size": "h3",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "button--outlined",
+            "product": "",
+            "product_width": 24,
+            "show_other_elements_with_product": true,
+            "aspect_ratio": "auto",
+            "vertical_position": "stretch",
+            "content_position": "justify-center",
+            "content_alignment": "text-center align-center",
+            "product_position": "between",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "aspect_ratio_mobile": "auto",
+            "content_alignment_mobile": "text-center--mobile align-center--mobile",
+            "content_position_mobile": "justify-center--mobile",
+            "product_position_mobile": "between",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "3"
+          }
+        }
+      },
+      "block_order": [
+        "template--16809880650043__659a65bf-3115-47f3-af72-a53dd56039e2-1667604434dda13274-0",
+        "template--16809880650043__659a65bf-3115-47f3-af72-a53dd56039e2-1667604434dda13274-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_layout": "seperated",
+        "block_size": "half",
+        "block_order_mobile": false,
+        "heading": "",
+        "heading_size": "h3",
+        "heading_alignment": "start",
+        "color_scheme": "",
+        "section_width": "max-w-full",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "03a45767-3819-40b4-a750-ab1add481edc": {
+      "type": "dual-tiles",
+      "blocks": {
+        "template--18086433161531__03a45767-3819-40b4-a750-ab1add481edc-1677165430713b18f7-0": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "",
+            "custom_background_color": "",
+            "heading": "",
+            "heading_size": "h3",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "button--outlined",
+            "product": "",
+            "product_width": 24,
+            "show_other_elements_with_product": true,
+            "aspect_ratio": "1/1",
+            "vertical_position": "start",
+            "content_position": "justify-center",
+            "content_alignment": "text-center align-center",
+            "product_position": "between",
+            "image": "shopify://shop_images/Vin_Rouge_-_elegant_chair.png",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "aspect_ratio_mobile": "auto",
+            "content_alignment_mobile": "text-center--mobile align-center--mobile",
+            "content_position_mobile": "justify-center--mobile",
+            "product_position_mobile": "between",
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_elegant_chair_e274bc7d-c27f-4d61-be9f-3825778c6d8b.png",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "3"
+          }
+        },
+        "template--18086433161531__03a45767-3819-40b4-a750-ab1add481edc-1677165430713b18f7-1": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "",
+            "custom_background_color": "",
+            "heading": "Who We Curate For",
+            "heading_size": "h3",
+            "text": "<p>For those who notice the details others walk past. The ones who choose a wine glass for how it feels in the hand, and a print for how it changes a room. If you find beauty in the ordinary — welcome.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "button--outlined",
+            "product": "",
+            "product_width": 24,
+            "show_other_elements_with_product": true,
+            "aspect_ratio": "auto",
+            "vertical_position": "stretch",
+            "content_position": "justify-center",
+            "content_alignment": "text-start align-start",
+            "product_position": "between",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "aspect_ratio_mobile": "auto",
+            "content_alignment_mobile": "text-center--mobile align-center--mobile",
+            "content_position_mobile": "justify-center--mobile",
+            "product_position_mobile": "between",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "3"
+          }
+        }
+      },
+      "block_order": [
+        "template--18086433161531__03a45767-3819-40b4-a750-ab1add481edc-1677165430713b18f7-0",
+        "template--18086433161531__03a45767-3819-40b4-a750-ab1add481edc-1677165430713b18f7-1"
+      ],
+      "settings": {
+        "section_layout": "seperated",
+        "block_size": "half",
+        "block_order_mobile": false,
+        "heading": "",
+        "heading_size": "h3",
+        "heading_alignment": "start",
+        "color_scheme": "scheme-1",
+        "section_width": "max-w-page",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "dual_tiles_U4QUqK": {
+      "type": "dual-tiles",
+      "blocks": {
+        "tile_h9r8wC": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-1",
+            "custom_background_color": "",
+            "heading": "Our Promise",
+            "heading_size": "h3",
+            "text": "<p>Every piece in the Vin Rouge collection is chosen because it earns its place — in your home and in your life. Quality without compromise. Beauty without explanation.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "button--filled",
+            "product": "",
+            "product_width": 24,
+            "show_other_elements_with_product": true,
+            "aspect_ratio": "auto",
+            "vertical_position": "stretch",
+            "content_position": "justify-center",
+            "content_alignment": "text-start align-start",
+            "product_position": "0",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "aspect_ratio_mobile": "auto",
+            "content_alignment_mobile": "text-center--mobile align-center--mobile",
+            "content_position_mobile": "justify-center--mobile",
+            "product_position_mobile": "0",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "3"
+          }
+        },
+        "tile_Vxbh9r": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "color_scheme": "scheme-1",
+            "custom_background_color": "",
+            "heading": "",
+            "heading_size": "h3",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "button--filled",
+            "product": "",
+            "product_width": 24,
+            "show_other_elements_with_product": true,
+            "aspect_ratio": "auto",
+            "vertical_position": "stretch",
+            "content_position": "justify-center",
+            "content_alignment": "text-center align-center",
+            "product_position": "0",
+            "image": "shopify://shop_images/Vin_Rouge_-_elegant_fireplace.jpg",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "aspect_ratio_mobile": "1/1",
+            "content_alignment_mobile": "text-center--mobile align-center--mobile",
+            "content_position_mobile": "justify-center--mobile",
+            "product_position_mobile": "0",
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_elegant_fireplace.jpg",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "3"
+          }
+        }
+      },
+      "block_order": [
+        "tile_h9r8wC",
+        "tile_Vxbh9r"
+      ],
+      "settings": {
+        "section_layout": "seperated",
+        "block_size": "half",
+        "block_order_mobile": false,
+        "heading": "",
+        "heading_size": "h3",
+        "heading_alignment": "start",
+        "color_scheme": "",
+        "section_width": "max-w-page",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "seo_content_NgxeeD": {
+      "type": "seo-content",
+      "settings": {
+        "section_layout": "normal",
+        "heading": "Come Find Us",
+        "heading_size": "h3",
+        "text": "<p>Follow along on Instagram and Pinterest for styling inspiration, behind-the-scenes glimpses of the art process, and a look at how our community brings Vin Rouge into their homes.</p>",
+        "content_alignment": "center",
+        "section_width": "max-w-narrower",
+        "color_scheme": "",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "6"
+      }
+    }
+  },
+  "order": [
+    "1658995208ad05f95f",
+    "9585dbdf-5519-43bd-a4c5-6aa99afe9a31",
+    "659a65bf-3115-47f3-af72-a53dd56039e2",
+    "03a45767-3819-40b4-a750-ab1add481edc",
+    "dual_tiles_U4QUqK",
+    "seo_content_NgxeeD"
+  ]
+}

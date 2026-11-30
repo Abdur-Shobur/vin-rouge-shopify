@@ -1,0 +1,128 @@
+<section class="vr-founder vr-section" aria-labelledby="vr-founder-{{ section.id }}">
+  <div class="vr-container vr-founder__grid">
+    <div class="vr-media vr-reveal" style="--a:{{ section.settings.tone_a }};--b:{{ section.settings.tone_b }}">
+      {%- if section.settings.image != blank -%}
+        {%- assign founder_alt = section.settings.image.alt | default: 'Founder' -%}
+        {{
+          section.settings.image
+          | image_url: width: 1200
+          | image_tag: loading: 'lazy', alt: founder_alt
+        }}
+      {%- endif -%}
+    </div>
+    <div class="vr-founder__copy vr-reveal">
+      {%- if section.settings.kicker != blank -%}
+        <span class="vr-kicker" id="vr-founder-{{ section.id }}">{{ section.settings.kicker }}</span>
+      {%- endif -%}
+      {%- if section.settings.quote != blank -%}
+        <blockquote>{{ section.settings.quote }}</blockquote>
+      {%- endif -%}
+      {%- if section.settings.cite != blank -%}
+        <cite>{{ section.settings.cite }}</cite>
+      {%- endif -%}
+      {%- if section.blocks.size > 0 -%}
+        <ol class="vr-steps">
+          {%- for block in section.blocks -%}
+            <li {{ block.shopify_attributes }}>
+              <div>
+                <strong>{{ block.settings.title }}</strong>
+                <span>{{ block.settings.text }}</span>
+              </div>
+            </li>
+          {%- endfor -%}
+        </ol>
+      {%- endif -%}
+      {%- if section.settings.button_label != blank -%}
+        <div>
+          <a class="vr-btn vr-btn-outline" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "VR Founder",
+  "tag": "section",
+  "class": "section-vr-founder",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "color",
+      "id": "tone_a",
+      "label": "Tone A",
+      "default": "#d8c3b0"
+    },
+    {
+      "type": "color",
+      "id": "tone_b",
+      "label": "Tone B",
+      "default": "#8a5a4a"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Meet the artist"
+    },
+    {
+      "type": "textarea",
+      "id": "quote",
+      "label": "Quote",
+      "default": "Every print in the collection starts with a brush, a canvas and a quiet afternoon."
+    },
+    {
+      "type": "text",
+      "id": "cite",
+      "label": "Citation",
+      "default": "Lauryn, founder of Vin Rouge and the artist behind every original piece"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Read our story"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Painted in acrylic"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Every piece begins as an original painting."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "VR Founder",
+      "blocks": [
+        { "type": "step", "settings": { "title": "Painted in acrylic", "text": "Every piece begins as an original painting." } },
+        { "type": "step", "settings": { "title": "Scanned at 300 DPI", "text": "Sharp at A4, A3 and US Letter sizes." } },
+        { "type": "step", "settings": { "title": "Yours in minutes", "text": "Download, print, frame — the same day." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

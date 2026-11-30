@@ -1,0 +1,73 @@
+<section class="vr-newsletter" aria-labelledby="vr-nl-{{ section.id }}">
+  <div class="vr-container vr-newsletter__inner">
+    <div>
+      {%- if section.settings.heading != blank -%}
+        <h2 id="vr-nl-{{ section.id }}">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <p>{{ section.settings.text }}</p>
+      {%- endif -%}
+    </div>
+    {% form 'customer', class: 'vr-nl-form' %}
+      <input type="hidden" name="contact[tags]" value="newsletter">
+      <label for="vr-nl-email-{{ section.id }}" class="visually-hidden">Email address</label>
+      <input
+        id="vr-nl-email-{{ section.id }}"
+        type="email"
+        name="contact[email]"
+        autocomplete="email"
+        placeholder="{{ section.settings.placeholder | default: 'Your email address' }}"
+        required
+      >
+      <button class="vr-btn vr-btn-primary" type="submit">{{ section.settings.button_label | default: 'Subscribe' }}</button>
+      {%- if form.posted_successfully? -%}
+        <p role="status">{{ section.settings.success_message | default: 'Thank you — you’re on the list.' }}</p>
+      {%- endif -%}
+    {% endform %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "VR Newsletter",
+  "tag": "section",
+  "class": "section-vr-newsletter",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Beautiful living, delivered."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "New prints, hosting ideas and studio notes from Lauryn."
+    },
+    {
+      "type": "text",
+      "id": "placeholder",
+      "label": "Input placeholder",
+      "default": "Your email address"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Subscribe"
+    },
+    {
+      "type": "text",
+      "id": "success_message",
+      "label": "Success message",
+      "default": "Thank you — you’re on the list."
+    }
+  ],
+  "presets": [
+    {
+      "name": "VR Newsletter"
+    }
+  ]
+}
+{% endschema %}

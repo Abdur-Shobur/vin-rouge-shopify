@@ -1,0 +1,251 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "page_banner_gViVwa": {
+      "type": "page-banner",
+      "settings": {
+        "enable_transparent_header": true,
+        "heading": "Shop the Vin Rouge Edit",
+        "heading_size": "h3",
+        "text": "",
+        "show_default_description": false,
+        "show_on_description": "desktop",
+        "content_position": "center",
+        "content_alignment": "center",
+        "media_position": "background",
+        "page_menu": "",
+        "enable_breadcrumbs": true,
+        "section_height": "50svh",
+        "content_width": "100%",
+        "video_external": "",
+        "show_controls_on_video": false,
+        "section_height_mobile": "50svh",
+        "video_external_mobile": "",
+        "show_controls_on_video_mobile": false,
+        "section_width": "max-w-narrow",
+        "color_scheme": "scheme-4",
+        "color_scheme_for_media": "",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "collection_UrALh6": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "scheme-1",
+            "collection": "artisan-aura",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": "Unique, handcrafted decor that tells a story of warmth and craftsmanship."
+          }
+        },
+        "collection_bWF9xk": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "scheme-1",
+            "collection": "graceful-gatherings",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": "Glassware and serveware for effortless entertaining and cherished moments."
+          }
+        },
+        "collection_cnNdkk": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "scheme-1",
+            "collection": "whispers-of-elegance",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": "Candle holders and delicate accents that add a quiet sophistication to your space."
+          }
+        },
+        "collection_NqLym7": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "scheme-1",
+            "collection": "digital-downloads",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": "An inspiring curation of artwork to breathe life and personality into your walls."
+          }
+        },
+        "collection_hm9ABp": {
+          "type": "collection",
+          "settings": {
+            "color_scheme": "scheme-1",
+            "collection": "serene-sanctuary",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": "Plush throws and comforting textiles that invite rest and relaxation."
+          }
+        },
+        "collection_8K9tWt": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "scheme-1",
+            "collection": "",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_UrALh6",
+        "collection_bWF9xk",
+        "collection_cnNdkk",
+        "collection_NqLym7",
+        "collection_hm9ABp",
+        "collection_8K9tWt"
+      ],
+      "settings": {
+        "collections_to_show": "selected",
+        "items_per_row": "4",
+        "items_per_row_mobile": "2",
+        "card_title_style": "card-single-text",
+        "collection_product_count": "hide",
+        "card_media_aspect_ratio": "3/4",
+        "collections_per_page": 12,
+        "pagination_style": "default",
+        "enable_infinity_scroll": false,
+        "section_width": "max-w-page",
+        "color_scheme": "",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "full_width_banner_bk9eKK": {
+      "type": "full-width-banner",
+      "blocks": {
+        "heading_3yNtzB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Curated for the Way You Live.",
+            "heading_size": "h3"
+          }
+        },
+        "content_axBXxL": {
+          "type": "content",
+          "settings": {
+            "content": "<p>Wine accessories, original art, and home essentials — each piece chosen with care, for a home that feels like you.</p>"
+          }
+        },
+        "buttons_amtQkk": {
+          "type": "buttons",
+          "settings": {
+            "button_link_1": "https://hellovinrouge.com/collections/all",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop All",
+            "button_style_1": "button--outlined",
+            "color_scheme_first_button": "",
+            "button_link_2": "/",
+            "button_label_2": "",
+            "button_style_2": "button--outlined",
+            "color_scheme_second_button": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_3yNtzB",
+        "content_axBXxL",
+        "buttons_amtQkk"
+      ],
+      "settings": {
+        "enable_transparent_header": false,
+        "media_position": "background",
+        "section_height": "third",
+        "content_position": "center",
+        "content_alignment": "center",
+        "video_external": "",
+        "show_controls_on_video": false,
+        "aspect_ratio": "auto",
+        "section_height_mobile": "half",
+        "content_position_mobile": "center",
+        "content_alignment_mobile": "center",
+        "video_external_mobile": "",
+        "show_controls_on_video_mobile": false,
+        "aspect_ratio_mobile": "auto",
+        "section_width": "max-w-full",
+        "color_scheme": "scheme-1",
+        "color_scheme_for_content": "scheme-4",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "90f0172d-db82-4963-95c4-6a1724783cd8": {
+      "type": "trust-indicators",
+      "blocks": {
+        "template--16809880650043__90f0172d-db82-4963-95c4-6a1724783cd8-16677286337545964d-0": {
+          "type": "indicator",
+          "settings": {
+            "title": "Fast Global Shipping",
+            "subheading": "",
+            "link_label": "",
+            "link": "/",
+            "icon": "theme-box"
+          }
+        },
+        "template--16809880650043__90f0172d-db82-4963-95c4-6a1724783cd8-16677286337545964d-1": {
+          "type": "indicator",
+          "settings": {
+            "title": "Free Returns",
+            "subheading": "",
+            "link_label": "",
+            "link": "/",
+            "icon": "theme-return"
+          }
+        },
+        "template--16809880650043__90f0172d-db82-4963-95c4-6a1724783cd8-16677286337545964d-2": {
+          "type": "indicator",
+          "settings": {
+            "title": "100% secure payment",
+            "subheading": "",
+            "link_label": "",
+            "link": "/",
+            "icon": "theme-padlock"
+          }
+        }
+      },
+      "block_order": [
+        "template--16809880650043__90f0172d-db82-4963-95c4-6a1724783cd8-16677286337545964d-0",
+        "template--16809880650043__90f0172d-db82-4963-95c4-6a1724783cd8-16677286337545964d-1",
+        "template--16809880650043__90f0172d-db82-4963-95c4-6a1724783cd8-16677286337545964d-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "swipe_on_mobile": true,
+        "slideshow_autoplay_interval": 3,
+        "content_direction": "horizontal",
+        "content_alignment": "text-center",
+        "content_size": "h5",
+        "icon_size": 4.8,
+        "color_scheme_for_blocks": "scheme-5",
+        "section_width": "max-w-page",
+        "color_scheme": "",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    }
+  },
+  "order": [
+    "page_banner_gViVwa",
+    "main",
+    "full_width_banner_bk9eKK",
+    "90f0172d-db82-4963-95c4-6a1724783cd8"
+  ]
+}

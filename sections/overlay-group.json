@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.overlay.name",
+  "type": "custom.overlay",
+  "sections": {
+    "cart-drawer": {
+      "type": "cart-drawer",
+      "settings": {
+        "card_media_aspect_ratio": "4/5",
+        "button_url": "shopify://collections/art-prints"
+      }
+    },
+    "quick-cart-drawer": {
+      "type": "quick-cart-drawer",
+      "settings": {
+        "color_scheme": "scheme-5"
+      }
+    },
+    "age-verification-popup": {
+      "type": "age-verification-popup",
+      "disabled": true,
+      "settings": {
+        "heading": "Verify your age",
+        "heading_size": "h5",
+        "text": "<p>You must be 18 years of age or older to enter this site. Please verify your age.</p>",
+        "content_alignment": "center",
+        "show_blurred_backdrop": false,
+        "button_confirm": "Yes",
+        "button_confirm_style": "button--filled",
+        "button_decline": "No",
+        "button_decline_url": "/",
+        "button_decline_style": "button--text",
+        "show_popup_on_customizer": false,
+        "color_scheme": ""
+      }
+    },
+    "newsletter-popup": {
+      "type": "newsletter-popup",
+      "settings": {
+        "delay": 5,
+        "image": "shopify://shop_images/Vin_Rouge_-_fall-wine-dining.png",
+        "heading": "Beautiful Living, Delivered.",
+        "heading_size": "h3",
+        "text": "<p>New arrivals, styling inspiration, and behind-the-scenes from the studio — straight to your inbox. No noise. Just beauty, delivered slowly.</p>",
+        "button_close_text": "No Thank You",
+        "show_popup_on_customizer": false,
+        "color_scheme": ""
+      }
+    }
+  },
+  "order": [
+    "cart-drawer",
+    "quick-cart-drawer",
+    "age-verification-popup",
+    "newsletter-popup"
+  ]
+}

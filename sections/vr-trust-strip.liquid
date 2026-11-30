@@ -1,0 +1,97 @@
+<section class="vr-trust" aria-label="{{ section.settings.accessibility_label | default: 'Why shop with us' }}">
+  <div class="vr-container">
+    <ul>
+      {%- for block in section.blocks -%}
+        <li {{ block.shopify_attributes }}>
+          {% render 'vr-icon', name: block.settings.icon %}
+          <div>
+            <strong>{{ block.settings.title }}</strong>
+            <span>{{ block.settings.text }}</span>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "VR Trust strip",
+  "tag": "section",
+  "class": "section-vr-trust",
+  "settings": [
+    {
+      "type": "text",
+      "id": "accessibility_label",
+      "label": "Accessibility label",
+      "default": "Why shop with us"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Trust item",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "download", "label": "Download" },
+            { "value": "truck", "label": "Truck" },
+            { "value": "lock", "label": "Lock" },
+            { "value": "check", "label": "Check" },
+            { "value": "mail", "label": "Mail" },
+            { "value": "return", "label": "Return" },
+            { "value": "clock", "label": "Clock" }
+          ],
+          "default": "download"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Instant download"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "300 DPI files in A4, A3 and US Letter"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "VR Trust strip",
+      "blocks": [
+        {
+          "type": "item",
+          "settings": {
+            "icon": "download",
+            "title": "Instant download",
+            "text": "300 DPI files in A4, A3 and US Letter"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free US shipping over $50",
+            "text": "$4.95 flat rate below that"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure checkout",
+            "text": "Shop Pay, Apple Pay, PayPal, Venmo and cards"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,70 @@
+{%- liquid
+  assign show_description = section.settings.show_description
+-%}
+
+<div class="vr-container">
+  {%- if section.settings.show_breadcrumbs -%}
+    <nav class="vr-crumbs" aria-label="Breadcrumb">
+      <a href="{{ routes.root_url }}">Home</a>
+      <span>/</span>
+      <span aria-current="page">{{ collection.title }}</span>
+    </nav>
+  {%- endif -%}
+
+  <header class="vr-coll-head">
+    <h1>{{ collection.title }}</h1>
+    {%- if show_description and collection.description != blank -%}
+      <p>{{ collection.description | strip_html | truncate: 180 }}</p>
+    {%- elsif section.settings.fallback_text != blank -%}
+      <p>{{ section.settings.fallback_text }}</p>
+    {%- endif -%}
+  </header>
+
+  {%- if section.settings.menu != blank -%}
+    <nav class="vr-chips" aria-label="Collections">
+      {%- for link in section.settings.menu.links -%}
+        <a
+          class="vr-chip"
+          href="{{ link.url }}"
+          {% if link.active or link.current or link.url == collection.url %}aria-current="page"{% endif %}
+        >
+          {{ link.title }}
+        </a>
+      {%- endfor -%}
+    </nav>
+  {%- endif -%}
+</div>
+
+{% schema %}
+{
+  "name": "VR Collection header",
+  "tag": "section",
+  "class": "section-vr-collection-header",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_breadcrumbs",
+      "label": "Show breadcrumbs",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_description",
+      "label": "Show collection description",
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "fallback_text",
+      "label": "Fallback text when no description",
+      "default": "Browse the collection."
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Collection chips menu",
+      "info": "Create a menu with links to Art prints, Hosting, Guides, Gifts, Shop all"
+    }
+  ]
+}
+{% endschema %}

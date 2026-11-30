@@ -1,0 +1,188 @@
+{{ 'vr-theme.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign featured = section.settings.featured_product
+  assign hero_image = section.settings.image
+  if hero_image == blank and featured != blank
+    assign hero_image = featured.featured_image
+  endif
+  assign tone_a = section.settings.tone_a | default: '#c9843f'
+  assign tone_b = section.settings.tone_b | default: '#6b1e2c'
+-%}
+
+<section class="vr-hero" id="vr-hero-{{ section.id }}">
+  <div class="vr-container vr-hero__grid">
+    <div class="vr-hero__art vr-reveal">
+      <div class="vr-media" style="--a:{{ tone_a }};--b:{{ tone_b }}">
+        {%- if hero_image != blank -%}
+          {%- assign hero_alt = hero_image.alt | default: section.settings.heading | strip_html -%}
+          {{
+            hero_image
+            | image_url: width: 1600
+            | image_tag:
+              loading: 'eager',
+              fetchpriority: 'high',
+              widths: '600,900,1200,1600',
+              sizes: '(min-width: 900px) 50vw, 100vw',
+              alt: hero_alt
+          }}
+        {%- endif -%}
+      </div>
+
+      {%- if featured != blank -%}
+        {%- liquid
+          assign chip_image = featured.featured_image
+          if featured.images.size > 1
+            assign chip_image = featured.images[1]
+          endif
+          assign display_title = featured.metafields.custom.display_title | default: featured.title
+          assign min_price = featured.price_min | money
+        -%}
+        <a class="vr-hero-tag" href="{{ featured.url }}">
+          <span class="ht-thumb" style="--a:{{ tone_a }};--b:{{ tone_b }}">
+            {%- if chip_image != blank -%}
+              {{ chip_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '' }}
+            {%- endif -%}
+          </span>
+          <span class="ht-body">
+            <span class="ht-kicker">
+              <span class="ht-dot" aria-hidden="true"></span>
+              {{ section.settings.chip_kicker | default: 'Featured original' }}
+            </span>
+            <strong>{{ display_title }}</strong>
+            <span class="ht-meta">{{ section.settings.chip_meta | default: featured.type }}</span>
+          </span>
+          <span class="ht-price">
+            <small>{{ section.settings.chip_price_label | default: 'Prints from' }}</small>
+            <b>{{ min_price }}</b>
+            <span class="ht-go" aria-hidden="true">{% render 'vr-icon', name: 'arrow' %}</span>
+          </span>
+        </a>
+      {%- endif -%}
+    </div>
+
+    <div class="vr-hero__copy">
+      {%- if section.settings.kicker != blank -%}
+        <span class="vr-kicker">{{ section.settings.kicker }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h1>{{ section.settings.heading }}</h1>
+      {%- endif -%}
+      {%- if section.settings.lede != blank -%}
+        <p class="lede">{{ section.settings.lede }}</p>
+      {%- endif -%}
+      <div class="vr-hero__ctas">
+        {%- if section.settings.button_label_1 != blank -%}
+          <a class="vr-btn vr-btn-primary" href="{{ section.settings.button_link_1 }}">{{ section.settings.button_label_1 }}</a>
+        {%- endif -%}
+        {%- if section.settings.button_label_2 != blank -%}
+          <a class="vr-btn vr-btn-outline" href="{{ section.settings.button_link_2 }}">{{ section.settings.button_label_2 }}</a>
+        {%- endif -%}
+      </div>
+      {%- if section.settings.note != blank -%}
+        <p class="vr-hero__note">{% render 'vr-icon', name: 'download' %}{{ section.settings.note }}</p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "VR Hero",
+  "tag": "section",
+  "class": "section-vr-hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Hero image"
+    },
+    {
+      "type": "product",
+      "id": "featured_product",
+      "label": "Featured product chip"
+    },
+    {
+      "type": "text",
+      "id": "chip_kicker",
+      "label": "Chip kicker",
+      "default": "Featured original"
+    },
+    {
+      "type": "text",
+      "id": "chip_meta",
+      "label": "Chip meta",
+      "default": "Acrylic · painted by Lauryn"
+    },
+    {
+      "type": "text",
+      "id": "chip_price_label",
+      "label": "Chip price label",
+      "default": "Prints from"
+    },
+    {
+      "type": "color",
+      "id": "tone_a",
+      "label": "Placeholder tone A",
+      "default": "#c9843f"
+    },
+    {
+      "type": "color",
+      "id": "tone_b",
+      "label": "Placeholder tone B",
+      "default": "#6B1E2C"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Hand-painted by Lauryn · Delivered instantly"
+    },
+    {
+      "type": "html",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Original art and <em>beautiful things</em> for the table."
+    },
+    {
+      "type": "textarea",
+      "id": "lede",
+      "label": "Supporting text",
+      "default": "Prints of Lauryn's acrylic paintings, ready to download and frame today — plus the wine tools and wooden serveware for evenings worth lingering in."
+    },
+    {
+      "type": "text",
+      "id": "button_label_1",
+      "label": "Primary button label",
+      "default": "Shop art prints"
+    },
+    {
+      "type": "url",
+      "id": "button_link_1",
+      "label": "Primary button link"
+    },
+    {
+      "type": "text",
+      "id": "button_label_2",
+      "label": "Secondary button label",
+      "default": "Shop hosting & wine"
+    },
+    {
+      "type": "url",
+      "id": "button_link_2",
+      "label": "Secondary button link"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note under CTAs",
+      "default": "Your download link arrives by email right after checkout."
+    }
+  ],
+  "presets": [
+    {
+      "name": "VR Hero"
+    }
+  ]
+}
+{% endschema %}

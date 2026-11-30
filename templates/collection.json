@@ -1,0 +1,57 @@
+{
+  "sections": {
+    "vr_collection_header": {
+      "type": "vr-collection-header",
+      "settings": {
+        "show_breadcrumbs": true,
+        "show_description": true,
+        "fallback_text": "Browse the collection.",
+        "menu": "collection-chips"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "blocks": {
+        "editorial_card": {
+          "type": "text-card",
+          "settings": {
+            "color_scheme": "scheme-2",
+            "text": "<p><small>From the journal</small></p><h3>Why printable art is the smarter choice</h3><p><a href=\"/blogs/news\">Read the guide</a></p>",
+            "button_link": "shopify://blogs/news",
+            "link_type": "button",
+            "button_label": "Read the guide",
+            "button_style": "button--text",
+            "content_position": "end",
+            "content_alignment": "start",
+            "content_position_mobile": "end",
+            "content_alignment_mobile": "start",
+            "position": 7,
+            "column_factor": 1,
+            "row_factor": 1
+          }
+        }
+      },
+      "block_order": ["editorial_card"],
+      "settings": {
+        "show_top_border_for_utilities_bar": true,
+        "enable_products_count": true,
+        "enable_sorting": true,
+        "enable_opened_accordions": true,
+        "filters": "drawer",
+        "products_per_row": "4",
+        "products_per_row_mobile": "2",
+        "products_per_page": 24,
+        "pagination_style": "default",
+        "enable_infinity_scroll": false,
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-1",
+        "spacing_top": "1",
+        "spacing_bottom": "4"
+      }
+    }
+  },
+  "order": [
+    "vr_collection_header",
+    "main"
+  ]
+}

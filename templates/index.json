@@ -1,0 +1,219 @@
+{
+  "sections": {
+    "vr_hero": {
+      "type": "vr-hero",
+      "settings": {
+        "kicker": "Hand-painted by Lauryn · Delivered instantly",
+        "heading": "Original art and <em>beautiful things</em> for the table.",
+        "lede": "Prints of Lauryn's acrylic paintings, ready to download and frame today — plus the wine tools and wooden serveware for evenings worth lingering in.",
+        "button_label_1": "Shop art prints",
+        "button_link_1": "shopify://collections/art-prints",
+        "button_label_2": "Shop hosting & wine",
+        "button_link_2": "shopify://collections/hosting",
+        "note": "Your download link arrives by email right after checkout.",
+        "chip_kicker": "Featured original",
+        "chip_meta": "Acrylic · painted by Lauryn",
+        "chip_price_label": "Prints from",
+        "tone_a": "#c9843f",
+        "tone_b": "#6B1E2C",
+        "featured_product": "autumn-walk"
+      }
+    },
+    "vr_trust": {
+      "type": "vr-trust-strip",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "icon": "download",
+            "title": "Instant download",
+            "text": "300 DPI files in A4, A3 and US Letter"
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free US shipping over $50",
+            "text": "$4.95 flat rate below that"
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "icon": "lock",
+            "title": "Secure checkout",
+            "text": "Shop Pay, Apple Pay, PayPal, Venmo and cards"
+          }
+        }
+      },
+      "block_order": ["t1", "t2", "t3"],
+      "settings": {
+        "accessibility_label": "Why shop with us"
+      }
+    },
+    "vr_cats": {
+      "type": "vr-category-tiles",
+      "blocks": {
+        "c1": {
+          "type": "tile",
+          "settings": {
+            "title": "Art prints",
+            "subtitle": "5 original paintings · from $20",
+            "collection": "art-prints",
+            "tone_a": "#e0b052",
+            "tone_b": "#5d5a2c"
+          }
+        },
+        "c2": {
+          "type": "tile",
+          "settings": {
+            "title": "Hosting & wine",
+            "subtitle": "Boards, serveware, wine tools",
+            "collection": "hosting",
+            "tone_a": "#5a3a26",
+            "tone_b": "#a9784a"
+          }
+        },
+        "c3": {
+          "type": "tile",
+          "settings": {
+            "title": "Guides",
+            "subtitle": "Printable guides for hosts",
+            "collection": "guides",
+            "tone_a": "#6b1e2c",
+            "tone_b": "#d8b48a"
+          }
+        },
+        "c4": {
+          "type": "tile",
+          "settings": {
+            "title": "Gifts under $50",
+            "subtitle": "Hostess & housewarming",
+            "collection": "gifts",
+            "tone_a": "#c08a55",
+            "tone_b": "#6b1e2c"
+          }
+        }
+      },
+      "block_order": ["c1", "c2", "c3", "c4"],
+      "settings": {
+        "heading": "Shop by what you're looking for"
+      }
+    },
+    "vr_prints": {
+      "type": "vr-product-row",
+      "settings": {
+        "kicker": "Original art",
+        "heading": "Painted by hand. Yours in minutes.",
+        "text": "Each print starts as an acrylic painting in Lauryn's studio. Download the 300 DPI file and print it at home or at any print shop.",
+        "link_label": "View all prints",
+        "link": "shopify://collections/art-prints",
+        "collection": "art-prints",
+        "products_to_show": 5,
+        "columns": 5,
+        "tighten_top": true
+      }
+    },
+    "vr_founder": {
+      "type": "vr-founder",
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "title": "Painted in acrylic",
+            "text": "Every piece begins as an original painting."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "title": "Scanned at 300 DPI",
+            "text": "Sharp at A4, A3 and US Letter sizes."
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "title": "Yours in minutes",
+            "text": "Download, print, frame — the same day."
+          }
+        }
+      },
+      "block_order": ["s1", "s2", "s3"],
+      "settings": {
+        "kicker": "Meet the artist",
+        "quote": "Every print in the collection starts with a brush, a canvas and a quiet afternoon.",
+        "cite": "Lauryn, founder of Vin Rouge and the artist behind every original piece",
+        "button_label": "Read our story",
+        "button_link": "shopify://pages/about-us",
+        "tone_a": "#d8c3b0",
+        "tone_b": "#8a5a4a"
+      }
+    },
+    "vr_hosting": {
+      "type": "vr-product-row",
+      "settings": {
+        "kicker": "The hosting edit",
+        "heading": "For evenings worth lingering in.",
+        "text": "Walnut boards, acacia serveware and wine tools chosen for tables that fill up slowly.",
+        "link_label": "Shop hosting & wine",
+        "link": "shopify://collections/hosting",
+        "collection": "hosting",
+        "products_to_show": 4,
+        "columns": 4,
+        "tighten_top": false
+      }
+    },
+    "vr_bundle": {
+      "type": "vr-bundle",
+      "blocks": {
+        "b1": { "type": "bullet", "settings": { "text": "Wine nights" } },
+        "b2": { "type": "bullet", "settings": { "text": "Room styling" } },
+        "b3": { "type": "bullet", "settings": { "text": "Dinner parties" } },
+        "b4": { "type": "bullet", "settings": { "text": "Wine tasting" } },
+        "b5": { "type": "bullet", "settings": { "text": "30-day home reset" } }
+      },
+      "block_order": ["b1", "b2", "b3", "b4", "b5"],
+      "settings": {
+        "kicker": "Digital guides",
+        "heading": "All five guides, one download.",
+        "text": "Plan wine nights, style a room, host a dinner party, run a tasting and reset your home in 30 days — printable, and on your device in minutes.",
+        "product": "the-complete-vin-rouge-collection",
+        "button_label": "Add to cart"
+      }
+    },
+    "vr_journal": {
+      "type": "vr-journal",
+      "settings": {
+        "kicker": "The journal",
+        "heading": "Ideas for the table and the walls",
+        "link_label": "Read the journal",
+        "link": "shopify://blogs/news",
+        "blog": "news",
+        "post_limit": 3
+      }
+    },
+    "vr_newsletter": {
+      "type": "vr-newsletter",
+      "settings": {
+        "heading": "Beautiful living, delivered.",
+        "text": "New prints, hosting ideas and studio notes from Lauryn.",
+        "placeholder": "Your email address",
+        "button_label": "Subscribe",
+        "success_message": "Thank you — you’re on the list."
+      }
+    }
+  },
+  "order": [
+    "vr_hero",
+    "vr_trust",
+    "vr_cats",
+    "vr_prints",
+    "vr_founder",
+    "vr_hosting",
+    "vr_bundle",
+    "vr_journal",
+    "vr_newsletter"
+  ]
+}

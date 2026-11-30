@@ -1,0 +1,221 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "trust_indicators_DXmKCE": {
+      "type": "trust-indicators",
+      "disabled": true,
+      "blocks": {
+        "indicator_HepHix": {
+          "type": "indicator",
+          "settings": {
+            "title": "Free Shipping Over $50",
+            "subheading": "Every beautiful piece deserves an effortless arrival.",
+            "link_label": "",
+            "link": "/",
+            "icon": "option-truck"
+          }
+        },
+        "indicator_WfHAMC": {
+          "type": "indicator",
+          "settings": {
+            "title": "Chosen With Intention",
+            "subheading": "Every item is handpicked for its beauty, quality, and the feeling it brings to everyday moments.",
+            "link_label": "",
+            "link": "/",
+            "icon": "option-heart"
+          }
+        },
+        "indicator_GAtac7": {
+          "type": "indicator",
+          "settings": {
+            "title": "Curated for Quality, Not Compromise",
+            "subheading": "Every piece is chosen because it earns its place — in your home and in your life.",
+            "link_label": "",
+            "link": "/",
+            "icon": "option-discount"
+          }
+        },
+        "indicator_JpT8DX": {
+          "type": "indicator",
+          "disabled": true,
+          "settings": {
+            "title": "Shop With Confidence",
+            "subheading": "Not quite right? Returns are simple and accepted within 14 days — no fuss, no friction.",
+            "link_label": "",
+            "link": "/",
+            "icon": "option-return"
+          }
+        }
+      },
+      "block_order": [
+        "indicator_HepHix",
+        "indicator_WfHAMC",
+        "indicator_GAtac7",
+        "indicator_JpT8DX"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "swipe_on_mobile": true,
+        "slideshow_autoplay_interval": 3,
+        "content_direction": "vertical",
+        "content_alignment": "text-center",
+        "content_size": "h7",
+        "icon_size": 4.8,
+        "color_scheme_for_blocks": "scheme-4",
+        "section_width": "max-w-full",
+        "color_scheme": "scheme-2",
+        "spacing_top": "6",
+        "spacing_bottom": "6"
+      }
+    },
+    "footer_xjQ6Rm": {
+      "type": "footer",
+      "blocks": {
+        "brand_M9BKRn": {
+          "type": "brand",
+          "settings": {
+            "column_factor": 6,
+            "row_factor": 1,
+            "logo": "{{ shop.brand.logo }}",
+            "logo_svg_code": "",
+            "logo_width": 100,
+            "logo_width_mobile": 100,
+            "text": "<p>Original art and considered pieces for the table, chosen by Lauryn. Based in the United States.</p><p>hellovinrougellc@gmail.com</p>",
+            "content_position_vertical": "start",
+            "content_alignment": "start",
+            "content_alignment_for_mobile": "end"
+          }
+        },
+        "newsletter_tAxYc6": {
+          "type": "newsletter",
+          "disabled": true,
+          "settings": {
+            "column_factor": 2,
+            "row_factor": 6,
+            "heading": "Beautiful Living, Delivered",
+            "text": "<p>New arrivals, styling inspiration, and behind-the-scenes from the studio — straight to your inbox.</p>",
+            "content_position_vertical": "start",
+            "content_alignment": "start",
+            "content_alignment_for_mobile": "start"
+          }
+        },
+        "link_list_yykxXc": {
+          "type": "link_list",
+          "settings": {
+            "column_factor": 3,
+            "row_factor": 1,
+            "menu_layout": "horizontal",
+            "menu": "quick-links",
+            "title": "",
+            "title_url": "",
+            "menu_link_opacity": 50,
+            "show_first_menu_on_mobile": true
+          }
+        },
+        "link_list_G348RN": {
+          "type": "link_list",
+          "settings": {
+            "column_factor": 4,
+            "row_factor": 1,
+            "menu_layout": "horizontal",
+            "menu": "footer",
+            "title": "",
+            "title_url": "",
+            "menu_link_opacity": 100,
+            "show_first_menu_on_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "brand_M9BKRn",
+        "newsletter_tAxYc6",
+        "link_list_yykxXc",
+        "link_list_G348RN"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "spacing_grid": "1",
+        "show_border_top": false,
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-2",
+        "spacing_top": "4",
+        "spacing_bottom": "2"
+      }
+    },
+    "footer_JadcgE": {
+      "type": "footer",
+      "blocks": {
+        "richtext_GWFib7": {
+          "type": "richtext",
+          "settings": {
+            "column_factor": 2,
+            "row_factor": 1,
+            "heading": "",
+            "text": "<p>Copyright © [year] Vin Rougé. All rights reserved. </p>",
+            "content_position_vertical": "start",
+            "content_alignment": "start",
+            "content_alignment_for_mobile": "start"
+          }
+        },
+        "payment_icons_g4NcKc": {
+          "type": "payment_icons",
+          "settings": {
+            "column_factor": 2,
+            "row_factor": 1,
+            "custom_payment_types": "master,visa,american_express,apple_pay,shopify_pay,diners_club,discover,google_pay",
+            "payment_icons_color": true,
+            "content_position_vertical": "center",
+            "content_alignment": "center",
+            "content_alignment_for_mobile": "center"
+          }
+        },
+        "follow_on_shop_KpEWtJ": {
+          "type": "follow_on_shop",
+          "name": "Follow on Social",
+          "settings": {
+            "column_factor": 2,
+            "row_factor": 1,
+            "content_position_vertical": "center",
+            "content_alignment": "end",
+            "content_alignment_for_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_GWFib7",
+        "payment_icons_g4NcKc",
+        "follow_on_shop_KpEWtJ"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "spacing_grid": "1",
+        "show_border_top": true,
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-2",
+        "spacing_top": "4",
+        "spacing_bottom": "4"
+      }
+    }
+  },
+  "order": [
+    "trust_indicators_DXmKCE",
+    "footer_xjQ6Rm",
+    "footer_JadcgE"
+  ]
+}
