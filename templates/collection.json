@@ -16,7 +16,7 @@
           "type": "text-card",
           "settings": {
             "color_scheme": "scheme-2",
-            "text": "<p><small>From the journal</small></p><h3>Why printable art is the smarter choice</h3><p><a href=\"/blogs/news\">Read the guide</a></p>",
+            "text": "<p>From the journal</p><h3>Why printable art is the smarter choice</h3><p><a href=\"/blogs/news\">Read the guide</a></p>",
             "button_link": "shopify://blogs/news",
             "link_type": "button",
             "button_label": "Read the guide",

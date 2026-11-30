@@ -10,14 +10,14 @@
 {
   "current": {
     "type_heading_font": "serif",
-    "heading_font_scale": 100,
+    "heading_font_scale": 110,
     "heading_letter_spacing": "0",
     "heading_text_transform": "none",
     "heading_word_break": "break-word",
     "type_body_font": "system_ui_n4",
-    "body_font_scale": 100,
+    "body_font_scale": 110,
     "body_letter_spacing": "0",
-    "type_italic_font": "serif_i4",
+    "type_italic_font": "serif",
     "italic_font_scale": 100,
     "type_button_font": "system_ui_n4",
     "button_letter_spacing": "0",
