@@ -18,8 +18,11 @@
         {%- assign product_block_class = 'product__divider' | append: ' ' | append: product_block_class -%}
         <hr class="{{ product_block_class }}" {{ block.shopify_attributes }}>
       {%- when 'title' -%}
-        {%- assign product_block_class = 'product__title' | append: ' ' | append: product_block_class -%}
-        {%- assign vr_display_title = product.metafields.custom.display_title | default: product.title -%}
+        {%- liquid
+          assign vr_heading_size = block.settings.heading_size | default: 'h5'
+          assign product_block_class = 'product__title' | append: ' ' | append: product_block_class | append: ' ' | append: vr_heading_size
+          assign vr_display_title = product.metafields.custom.display_title.value | default: product.metafields.custom.display_title | default: product.title
+        -%}
         <h1 class="{{ product_block_class }}" {{ block.shopify_attributes }}>
           {{- vr_display_title | escape -}}
         </h1>

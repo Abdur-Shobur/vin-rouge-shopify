@@ -2,11 +2,16 @@
 
 <script src="{{- 'product-set-recently-viewed.js' | asset_url -}}" defer="defer"></script>
 
+{%- liquid
+  assign vr_text_size = section.settings.vr_text_size | default: 85
+  assign vr_text_scale = vr_text_size | times: 0.01
+-%}
 {%- style -%}
   #shopify-section-{{ section.id }} > div {
     padding-block-start: calc(var(--section-spacing-unit-size) * {{ section.settings.spacing_top }});
     padding-block-end: calc(var(--section-spacing-unit-size) * {{ section.settings.spacing_bottom }});
     --product-block-spacing-unit: {{ section.settings.spacing_grid }}rem;
+    --vr-pdp-text-scale: {{ vr_text_scale }};
   }
   @media (min-width: 750px) {
     #shopify-section-{{ section.id }} .product-grid {
@@ -1806,6 +1811,21 @@
     }
   ],
   "settings": [
+    {
+      "type": "header",
+      "content": "Vin Rouge typography"
+    },
+    {
+      "type": "range",
+      "id": "vr_text_size",
+      "min": 70,
+      "max": 110,
+      "step": 5,
+      "unit": "%",
+      "label": "Product details text size",
+      "default": 85,
+      "info": "Scales title, price, options, and buy box text. Lower = smaller."
+    },
     {
       "type": "header",
       "content": "Gallery settings"

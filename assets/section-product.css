@@ -395,7 +395,7 @@
 
 @media screen and (max-width: 750px) {
   .product .product__title {
-    font-size: calc(var(--font-heading-scale) * 2.4rem);
+    /* Size comes from Heading size class (h6–h2); keep line-height only */
     line-height: calc(1 + 0.3 / var(--font-heading-scale));
   }
 }

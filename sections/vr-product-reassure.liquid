@@ -8,9 +8,11 @@
   elsif section.settings.force_mode == 'physical'
     assign is_digital = false
   endif
+  assign vr_text_size = section.settings.vr_text_size | default: 85
+  assign vr_text_scale = vr_text_size | times: 0.01
 -%}
 
-<div class="vr-container" style="padding-bottom:0">
+<div class="vr-container section-vr-product-reassure" style="padding-bottom:0;--vr-pdp-text-scale:{{ vr_text_scale }}">
   <div class="vr-pdp" style="padding-top:0;padding-bottom:var(--vr-section);display:block">
     {%- if section.blocks.size > 0 -%}
       <ul class="assure">
@@ -78,6 +80,17 @@
     "templates": ["product"]
   },
   "settings": [
+    {
+      "type": "range",
+      "id": "vr_text_size",
+      "min": 70,
+      "max": 110,
+      "step": 5,
+      "unit": "%",
+      "label": "Text size",
+      "default": 85,
+      "info": "Match the Product information section text size."
+    },
     {
       "type": "select",
       "id": "force_mode",

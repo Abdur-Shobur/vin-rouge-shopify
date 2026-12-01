@@ -52,6 +52,7 @@
         "1e0c79e9-7de0-4eee-b9c5-f27132635fb8": {
           "type": "title",
           "settings": {
+            "heading_size": "h6",
             "spacing_bottom": "2"
           }
         },
@@ -230,6 +231,7 @@
         "h2 {/* Size and Structure */ font-size: 3rem; letter-spacing: -0.04em; line-height: 1.1; font-weight: 700; /* White text for dark backgrounds */ color: #ffffff; /* Spacing */ margin-top: 3rem; margin-bottom: 1.5rem;}"
       ],
       "settings": {
+        "vr_text_size": 85,
         "product_media_layout": "product__media-layout--grid",
         "product_media_layout_mobile": "product__media-layout--partial--sm",
         "product_media_aspect_ratio": "4/5",
@@ -520,7 +522,9 @@
       },
       "block_order": ["a1", "a2", "a3", "a4", "a5", "a6", "a7", "acc1", "acc2", "acc3", "acc4", "acc5"],
       "settings": {
-        "force_mode": "auto"
+        "vr_text_size": 85,
+        "force_mode": "auto",
+        "show_description": true
       }
     },
     "recommendations": {
